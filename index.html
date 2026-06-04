@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Insha Taj Shaikh | AWS Cloud Portfolio</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;600&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    :root {
+      --aws-orange: #FF9900;
+      --aws-dark: #232F3E;
+      --aws-light: #F8F8F8;
+    }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--aws-dark);
+      color: #fff;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #1a2332 0%, #232F3E 100%);
+      padding: 3rem 2rem;
+      text-align: center;
+      border-bottom: 3px solid var(--aws-orange);
+    }
+    .aws-badge {
+      display: inline-block;
+      background: var(--aws-orange);
+      color: #000;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 5px 15px;
+      border-radius: 3px;
+      letter-spacing: 2px;
+      margin-bottom: 1.5rem;
+    }
+    h1 {
+      font-family: 'Space Mono', monospace;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      color: #fff;
+    }
+    h1 span { color: var(--aws-orange); }
+    .subtitle {
+      color: #8a9bb0;
+      margin-top: 0.75rem;
+      font-size: 1.1rem;
+      font-weight: 300;
+    }
+    main { max-width: 900px; margin: 3rem auto; padding: 0 1.5rem; }
+    .section-title {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--aws-orange);
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+    .service-card {
+      background: #1a2332;
+      border: 1px solid #2d3f55;
+      border-radius: 8px;
+      padding: 1.25rem;
+      text-align: center;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .service-card:hover {
+      border-color: var(--aws-orange);
+      transform: translateY(-3px);
+    }
+    .service-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+    .service-name {
+      font-family: 'Space Mono', monospace;
+      font-size: 0.75rem;
+      color: var(--aws-orange);
+      font-weight: 700;
+    }
+    .service-desc { font-size: 0.8rem; color: #8a9bb0; margin-top: 0.25rem; }
+    .arch-box {
+      background: #1a2332;
+      border: 1px solid #2d3f55;
+      border-radius: 8px;
+      padding: 2rem;
+      margin-bottom: 3rem;
+      font-family: 'Space Mono', monospace;
+      font-size: 0.85rem;
+      color: #8a9bb0;
+      line-height: 2;
+      text-align: center;
+    }
+    .arch-box .highlight { color: var(--aws-orange); }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      border-top: 1px solid #2d3f55;
+      color: #8a9bb0;
+      font-size: 0.85rem;
+    }
+    footer a { color: var(--aws-orange); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="aws-badge">☁️ HOSTED ON AWS S3 + CLOUDFRONT</div>
+    <h1>Insha <span>Taj</span> Shaikh</h1>
+    <p class="subtitle">Cloud Computing & AWS Infrastructure</p>
+  </header>
+
+  <main>
+    <p class="section-title">// AWS Services Used in This Project</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🪣</div>
+        <div class="service-name">Amazon S3</div>
+        <div class="service-desc">Static file hosting & versioning</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌐</div>
+        <div class="service-name">CloudFront</div>
+        <div class="service-desc">CDN + HTTPS delivery</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔒</div>
+        <div class="service-name">IAM</div>
+        <div class="service-desc">Least-privilege access</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <div class="service-name">CloudWatch</div>
+        <div class="service-desc">Monitoring & billing alerts</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔐</div>
+        <div class="service-name">ACM</div>
+        <div class="service-desc">Free SSL certificate</div>
+      </div>
+    </div>
+
+    <p class="section-title">// Architecture</p>
+    <div class="arch-box">
+      <span class="highlight">Browser</span>
+      → HTTPS →
+      <span class="highlight">CloudFront CDN</span>
+      → Origin Request →
+      <span class="highlight">S3 Bucket</span>
+      <br/>
+      <span class="highlight">IAM Policy</span>
+      restricts access |
+      <span class="highlight">CloudWatch</span>
+      monitors everything
+    </div>
+  </main>
+
+  <footer>
+    Built & deployed by <strong>Insha Taj Shaikh</strong> |
+    <a href="mailto:inshashaikh1210@gmail.com">inshashaikh1210@gmail.com</a>
+  </footer>
+</body>
+</html>
